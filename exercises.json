@@ -1,0 +1,183 @@
+[
+  {
+    "name": "Jumping Jacks",
+    "type": "cardio",
+    "muscle_group": "full-body",
+    "difficulty": "beginner",
+    "equipment": "none",
+    "calories_per_min": 8,
+    "duration_default": 5,
+    "sets_reps_default": "3x30 sec",
+    "notes": "Maintain steady pace and land softly."
+  },
+  {
+    "name": "Push-ups",
+    "type": "strength",
+    "muscle_group": "chest",
+    "difficulty": "beginner",
+    "equipment": "none",
+    "calories_per_min": 7,
+    "sets_reps_default": "3x10",
+    "notes": "Keep core engaged and back straight."
+  },
+  {
+    "name": "Incline Push-ups",
+    "type": "strength",
+    "muscle_group": "chest",
+    "difficulty": "moderate",
+    "equipment": "bench or elevated surface",
+    "calories_per_min": 7.5,
+    "sets_reps_default": "4x12",
+    "notes": "Place hands on elevated surface for deeper chest activation."
+  },
+  {
+    "name": "Decline Push-ups",
+    "type": "strength",
+    "muscle_group": "chest",
+    "difficulty": "advanced",
+    "equipment": "bench or box",
+    "calories_per_min": 8,
+    "sets_reps_default": "4x15",
+    "notes": "Feet elevated, increases difficulty significantly."
+  },
+  {
+    "name": "Bodyweight Squats",
+    "type": "strength",
+    "muscle_group": "legs",
+    "difficulty": "beginner",
+    "equipment": "none",
+    "calories_per_min": 6,
+    "sets_reps_default": "3x15",
+    "notes": "Keep knees aligned with toes and back straight."
+  },
+  {
+    "name": "Jump Squats",
+    "type": "strength",
+    "muscle_group": "legs",
+    "difficulty": "moderate",
+    "equipment": "none",
+    "calories_per_min": 9,
+    "sets_reps_default": "4x12",
+    "notes": "Explosive jump at the top, land softly to protect knees."
+  },
+  {
+    "name": "Pistol Squats",
+    "type": "strength",
+    "muscle_group": "legs",
+    "difficulty": "advanced",
+    "equipment": "none",
+    "calories_per_min": 10,
+    "sets_reps_default": "4x8 each leg",
+    "notes": "Requires balance, hold onto a support if needed."
+  },
+  {
+    "name": "Plank",
+    "type": "core",
+    "muscle_group": "abs",
+    "difficulty": "beginner",
+    "equipment": "none",
+    "calories_per_min": 4,
+    "sets_reps_default": "3x30 sec",
+    "notes": "Maintain straight line from shoulders to heels."
+  },
+  {
+    "name": "Side Plank with Hip Dips",
+    "type": "core",
+    "muscle_group": "obliques",
+    "difficulty": "moderate",
+    "equipment": "none",
+    "calories_per_min": 5.5,
+    "sets_reps_default": "3x20 sec each side",
+    "notes": "Dip hips slowly towards floor for extra core activation."
+  },
+  {
+    "name": "Plank to Push-up",
+    "type": "core",
+    "muscle_group": "abs",
+    "difficulty": "advanced",
+    "equipment": "none",
+    "calories_per_min": 6.5,
+    "sets_reps_default": "3x12",
+    "notes": "Transition from forearm plank to push-up position repeatedly."
+  },
+  {
+    "name": "Mountain Climbers",
+    "type": "cardio",
+    "muscle_group": "core",
+    "difficulty": "moderate",
+    "equipment": "none",
+    "calories_per_min": 8.5,
+    "sets_reps_default": "4x30 sec",
+    "notes": "Drive knees towards chest, keep core tight."
+  },
+  {
+    "name": "Burpees",
+    "type": "cardio",
+    "muscle_group": "full-body",
+    "difficulty": "advanced",
+    "equipment": "none",
+    "calories_per_min": 10,
+    "sets_reps_default": "4x12",
+    "notes": "Explosive jump + push-up in each rep."
+  },
+  {
+    "name": "Glute Bridges",
+    "type": "strength",
+    "muscle_group": "glutes",
+    "difficulty": "beginner",
+    "equipment": "none",
+    "calories_per_min": 5,
+    "sets_reps_default": "3x15",
+    "notes": "Squeeze glutes at top."
+  },
+  {
+    "name": "Single-Leg Glute Bridge",
+    "type": "strength",
+    "muscle_group": "glutes",
+    "difficulty": "moderate",
+    "equipment": "none",
+    "calories_per_min": 6,
+    "sets_reps_default": "3x12 each leg",
+    "notes": "Lift one leg off the floor for added difficulty."
+  },
+  {
+    "name": "Pull-ups",
+    "type": "strength",
+    "muscle_group": "back",
+    "difficulty": "advanced",
+    "equipment": "pull-up bar",
+    "calories_per_min": 9,
+    "sets_reps_default": "3x8",
+    "notes": "Full range of motion, engage lats fully."
+  },
+  {
+    "name": "Skipping (Imaginary Rope)",
+    "type": "cardio",
+    "muscle_group": "legs",
+    "difficulty": "beginner",
+    "equipment": "none",
+    "calories_per_min": 11,
+    "duration_default": 3,
+    "notes": "Jump lightly, steady rhythm."
+  },
+  {
+    "name": "Weighted Skipping",
+    "type": "cardio",
+    "muscle_group": "legs",
+    "difficulty": "moderate",
+    "equipment": "jump rope + light ankle weights",
+    "calories_per_min": 13,
+    "duration_default": 4,
+    "notes": "Increase intensity by adding weights."
+  },
+  {
+    "name": "Sprint Intervals",
+    "type": "cardio",
+    "muscle_group": "full-body",
+    "difficulty": "advanced",
+    "equipment": "track/treadmill",
+    "calories_per_min": 15,
+    "duration_default": 8,
+    "notes": "Alternate 30 sec sprint + 30 sec rest."
+  }
+]

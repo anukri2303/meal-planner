@@ -1,0 +1,112 @@
+[
+  {
+    "meal_type": "breakfast",
+    "diet_type": "veg",
+    "name": "Poha with Vegetables",
+    "calories": 250,
+    "protein": 6,
+    "carbs": 40,
+    "fat": 5,
+    "notes": "Light and filling, easy to digest."
+  },
+  {
+    "meal_type": "breakfast",
+    "diet_type": "veg",
+    "name": "Vegetable Upma",
+    "calories": 280,
+    "protein": 7,
+    "carbs": 45,
+    "fat": 6,
+    "notes": "Rich in fiber and keeps you full longer."
+  },
+  {
+    "meal_type": "breakfast",
+    "diet_type": "non-veg",
+    "name": "Egg Bhurji with Multigrain Toast",
+    "calories": 300,
+    "protein": 14,
+    "carbs": 25,
+    "fat": 10,
+    "notes": "Great protein-rich start to the day."
+  },
+  {
+    "meal_type": "lunch",
+    "diet_type": "veg",
+    "name": "Dal, Brown Rice & Salad",
+    "calories": 400,
+    "protein": 12,
+    "carbs": 65,
+    "fat": 7,
+    "notes": "Balanced meal with protein and fiber."
+  },
+  {
+    "meal_type": "lunch",
+    "diet_type": "veg",
+    "name": "Paneer Bhurji with 2 Chapatis",
+    "calories": 450,
+    "protein": 18,
+    "carbs": 40,
+    "fat": 12,
+    "notes": "High in protein and vegetarian friendly."
+  },
+  {
+    "meal_type": "lunch",
+    "diet_type": "non-veg",
+    "name": "Grilled Chicken, Quinoa & Stir-Fried Veggies",
+    "calories": 500,
+    "protein": 30,
+    "carbs": 45,
+    "fat": 15,
+    "notes": "Perfect for muscle recovery and energy."
+  },
+  {
+    "meal_type": "snack",
+    "diet_type": "veg",
+    "name": "Sprouts Salad with Lemon",
+    "calories": 150,
+    "protein": 9,
+    "carbs": 20,
+    "fat": 3,
+    "notes": "Light, high-protein, and refreshing."
+  },
+  {
+    "meal_type": "snack",
+    "diet_type": "non-veg",
+    "name": "Boiled Eggs (2) with Pepper",
+    "calories": 150,
+    "protein": 13,
+    "carbs": 1,
+    "fat": 10,
+    "notes": "Simple and rich in protein."
+  },
+  {
+    "meal_type": "dinner",
+    "diet_type": "veg",
+    "name": "Vegetable Khichdi with Curd",
+    "calories": 350,
+    "protein": 10,
+    "carbs": 55,
+    "fat": 7,
+    "notes": "Light dinner option, easy to digest."
+  },
+  {
+    "meal_type": "dinner",
+    "diet_type": "veg",
+    "name": "Palak Paneer with 2 Phulkas",
+    "calories": 380,
+    "protein": 16,
+    "carbs": 40,
+    "fat": 10,
+    "notes": "Rich in iron and protein."
+  },
+  {
+    "meal_type": "dinner",
+    "diet_type": "non-veg",
+    "name": "Grilled Fish with Steamed Veggies",
+    "calories": 420,
+    "protein": 28,
+    "carbs": 20,
+    "fat": 12,
+    "notes": "High-quality protein and omega-3s."
+  }
+]
